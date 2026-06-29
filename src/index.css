@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* ── Light theme variables ── */
+:root {
+  --brand:        #8B6B0A;
+  --brand-dark:   #6B5108;
+  --brand-light:  #fdf6e3;
+  --accent:       #c9a84c;
+  --bg:           #ffffff;
+  --bg-secondary: #faf5ec;
+  --surface:      #ffffff;
+  --surface-alt:  #fdf6e3;
+  --border:       #e5e0d4;
+  --text-heading: #1a1205;
+  --text-body:    #4b4535;
+  --text-muted:   #7a7260;
+  --ink-dark:     #1a1205;
+}
+
+/* ── Dark theme variables ── */
+html.dark {
+  --bg:           #121009;
+  --bg-secondary: #1c1810;
+  --surface:      #1f1b12;
+  --surface-alt:  #2a2318;
+  --border:       #3a3020;
+  --text-heading: #f5edd8;
+  --text-body:    #c8b98a;
+  --text-muted:   #8a7a5a;
+  --ink-dark:     #f5edd8;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--bg);
+    color: var(--text-body);
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  #root { width: 100%; }
+}
+
+/* ── Scoped dark-mode overrides for sections that use bg-white / bg-[#faf5ec] ── */
+html.dark .dm-bg        { background-color: var(--bg) !important; }
+html.dark .dm-bg-alt    { background-color: var(--bg-secondary) !important; }
+html.dark .dm-surface   { background-color: var(--surface) !important; }
+html.dark .dm-border    { border-color: var(--border) !important; }
+html.dark .dm-heading   { color: var(--text-heading) !important; }
+html.dark .dm-body      { color: var(--text-body) !important; }
+html.dark .dm-muted     { color: var(--text-muted) !important; }

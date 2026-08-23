@@ -27,7 +27,7 @@ export default function About() {
       >
         <div className="max-w-3xl mx-auto px-6">
           <h1 className="text-4xl lg:text-5xl font-bold mb-4">About Us</h1>
-          <p className="text-gray-300 text-base"><span className="text-[#c9a84c]">Fongang Cyril Consultancy</span> › About Us</p>
+          <p className="text-gray-300 text-base"><span className="text-[#c9a84c]">Africa Gateway Consultancy</span> › About Us</p>
         </div>
       </section>
 
@@ -45,7 +45,7 @@ export default function About() {
             <div>
               <SectionHeader eyebrow="Our Story" title="Built on Decades of African Mineral Expertise" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Founded in 2009 in Kampala, Uganda, Fongang Cyril Consultancy was established by a team of geologists and mining engineers who saw a critical gap in the market: African mineral projects needed world-class technical expertise delivered with a deep understanding of local contexts, regulations, and communities.
+                Founded in 2009 in Kampala, Uganda, Africa Gateway Consultancy was established by a team of geologists and mining engineers who saw a critical gap in the market: African mineral projects needed world-class technical expertise delivered with a deep understanding of local contexts, regulations, and communities.
               </p>
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
                 Over fifteen years, we have grown from a boutique geological practice into a full-spectrum mineral consultancy with a presence in twelve countries. Our clients range from junior explorers to major mining houses, as well as development finance institutions and governments seeking independent technical opinions.

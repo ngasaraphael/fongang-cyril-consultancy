@@ -5,7 +5,7 @@ import { CONTACT } from '../../data/siteData';
 // Strip spaces and + for the wa.me URL
 const waNumber = CONTACT.phone.replace(/[\s+]/g, '');
 const waMessage = encodeURIComponent(
-  "Hello Fongang Cyril Consultancy, I'd like to enquire about your mineral consultancy services."
+  "Hello Africa Gateway Consultancy, I'd like to enquire about your mineral consultancy services."
 );
 const WA_URL = `https://wa.me/${waNumber}?text=${waMessage}`;
 
@@ -22,10 +22,10 @@ export default function WhatsAppButton() {
           <div className="bg-[#25D366] px-4 py-4 flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-sm">FCC</span>
+                <span className="text-white font-bold text-sm">AGC</span>
               </div>
               <div>
-                <p className="text-white font-semibold text-sm">Fongang Cyril Consultancy</p>
+                <p className="text-white font-semibold text-sm">Africa Gateway Consultancy</p>
                 <span className="flex items-center gap-1 text-xs text-white/80">
                   <span className="w-1.5 h-1.5 bg-white rounded-full inline-block" />
                   Typically replies within minutes

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Mail, Phone, Send, MessageCircle, AtSign, Share2 } from 'lucide-react';
+import { MapPin, Mail, Send, MessageCircle, AtSign, Share2 } from 'lucide-react';
 import { CONTACT, NAV_LINKS } from '../../data/siteData';
 
 export default function Footer() {
@@ -11,10 +11,10 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="w-12 h-10 bg-[#8B6B0A] rounded-lg flex items-center justify-center px-1">
-                <span className="text-white font-bold text-xs tracking-tight">FCC</span>
+                <span className="text-white font-bold text-xs tracking-tight">AGC</span>
               </div>
               <div>
-                <div className="font-bold text-white text-lg">Fongang Cyril</div>
+                <div className="font-bold text-white text-lg">Africa Gateway</div>
                 <div className="text-xs text-[#c9a84c] font-semibold tracking-widest uppercase">Consultancy</div>
               </div>
             </div>
@@ -78,17 +78,9 @@ export default function Footer() {
                 <MapPin size={15} className="mt-0.5 shrink-0 text-[#c9a84c]" />
                 {CONTACT.address}
               </li>
-              <li>
-                <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-3 text-sm text-gray-400 hover:text-[#c9a84c] transition-colors">
-                  <Mail size={15} className="shrink-0 text-[#c9a84c]" />
-                  {CONTACT.email}
-                </a>
-              </li>
-              <li>
-                <a href={`tel:${CONTACT.phone}`} className="flex items-center gap-3 text-sm text-gray-400 hover:text-[#c9a84c] transition-colors">
-                  <Phone size={15} className="shrink-0 text-[#c9a84c]" />
-                  {CONTACT.phone}
-                </a>
+              <li className="flex items-center gap-3 text-sm text-gray-400">
+                <Mail size={15} className="shrink-0 text-[#c9a84c]" />
+                {CONTACT.email}
               </li>
             </ul>
           </div>
@@ -98,7 +90,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
-          <span>Â© {new Date().getFullYear()} Fongang Cyril Consultancy. All rights reserved.</span>
+          <span>Â© {new Date().getFullYear()} Africa Gateway Consultancy. All rights reserved.</span>
           <div className="flex gap-5">
             <Link to="#" className="hover:text-[#c9a84c] transition-colors">Privacy Policy</Link>
             <Link to="#" className="hover:text-[#c9a84c] transition-colors">Terms of Use</Link>

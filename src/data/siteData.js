@@ -1,3 +1,6 @@
+import partnerXinyang from '../assets/partner-site-xinyang.jpg';
+import partnerCaminco from '../assets/partner-site-caminco.jpg';
+
 export const NAV_LINKS = [
   { label: 'Home', href: '/' },
   {
@@ -20,8 +23,6 @@ export const NAV_LINKS = [
       { label: 'Compliance & Licensing', href: '/services#compliance' },
     ],
   },
-  { label: 'Projects', href: '/projects' },
-  { label: 'Blog', href: '/blog' },
   { label: 'Contact Us', href: '/contact' },
 ];
 
@@ -81,7 +82,7 @@ export const TESTIMONIALS = [
   {
     name: 'Dr. James Okafor',
     role: 'CEO, Okafor Resources Ltd.',
-    text: 'Fongang Cyril Consultancy transformed our exploration programme. Their geological expertise and knowledge of African regulatory landscapes is second to none. We moved from concept to drilling permit in under six months.',
+    text: 'Africa Gateway Consultancy transformed our exploration programme. Their geological expertise and knowledge of African regulatory landscapes is second to none. We moved from concept to drilling permit in under six months.',
     rating: 5,
   },
   {
@@ -98,30 +99,20 @@ export const TESTIMONIALS = [
   },
 ];
 
-export const PROJECTS = [
-  {
-    title: 'Kitwe Copper Belt Assessment',
-    country: 'Zambia',
-    type: 'Feasibility Study',
-    image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80',
-  },
-  {
-    title: 'Liptako Gold Corridor',
-    country: 'Burkina Faso',
-    type: 'Exploration',
-    image: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=80',
-  },
-  {
-    title: 'Katanga Cobalt Project',
-    country: 'DRC',
-    type: 'Project Management',
-    image: 'https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?w=600&q=80',
-  },
-];
-
 export const CONTACT = {
-  address: 'Back 14 Jenkins Street, Malingo Junction, Buea, Cameroon',
+  address: 'Douala, Carrefour Lycée Makepe',
   phone: '+256 700 123 456',
-  email: 'info@fongangcyrilconsultancy.com',
+  email: 'gatewayafricangold@gmail.com',
   hours: 'Monday – Friday: 08:00 – 17:00 EAT',
 };
+
+export const PARTNER_COMPANIES = [
+  {
+    name: 'Xin Yang',
+    image: partnerXinyang,
+  },
+  {
+    name: 'Caminco SA',
+    image: partnerCaminco,
+  },
+];

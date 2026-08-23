@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown, MapPin, Mail, Phone, Sun, Moon } from 'lucide-react';
+import { Menu, X, ChevronDown, MapPin, Mail, Sun, Moon } from 'lucide-react';
 import { NAV_LINKS, CONTACT } from '../../data/siteData';
 import { useTheme } from '../../context/ThemeContext';
 
@@ -30,12 +30,9 @@ export default function Navbar() {
             {CONTACT.address}
           </span>
           <div className="flex items-center gap-6">
-            <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-1.5 hover:text-[#c9a84c] transition-colors">
+            <span className="flex items-center gap-1.5 opacity-90">
               <Mail size={13} />{CONTACT.email}
-            </a>
-            <a href={`tel:${CONTACT.phone}`} className="flex items-center gap-1.5 hover:text-[#c9a84c] transition-colors">
-              <Phone size={13} />{CONTACT.phone}
-            </a>
+            </span>
           </div>
         </div>
       </div>
@@ -52,10 +49,10 @@ export default function Navbar() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
             <div className="w-12 h-10 bg-[#8B6B0A] rounded-lg flex items-center justify-center px-1">
-              <span className="text-white font-bold text-xs tracking-tight">FCC</span>
+              <span className="text-white font-bold text-xs tracking-tight">AGC</span>
             </div>
             <div className="leading-tight">
-              <div className={`font-bold text-lg tracking-tight ${dark ? 'text-[#f5edd8]' : 'text-[#8B6B0A]'}`}>Fongang Cyril</div>
+              <div className={`font-bold text-lg tracking-tight ${dark ? 'text-[#f5edd8]' : 'text-[#8B6B0A]'}`}>Africa Gateway</div>
               <div className="text-xs text-[#c9a84c] font-semibold tracking-widest uppercase">Consultancy</div>
             </div>
           </Link>

@@ -1,20 +1,53 @@
+import { useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import SectionHeader from '../components/ui/SectionHeader';
 import Button from '../components/ui/Button';
 import StatCounter from '../components/ui/StatCounter';
 import ServiceCard from '../components/ui/ServiceCard';
 import TestimonialCard from '../components/ui/TestimonialCard';
-import { STATS, SERVICES, TESTIMONIALS, PROJECTS } from '../data/siteData';
+import { STATS, SERVICES, TESTIMONIALS, PARTNER_COMPANIES } from '../data/siteData';
 import { Link } from 'react-router-dom';
+import goldCoinStacks from '../assets/gold-coin-stacks.jpg';
+import goldBarsCoins from '../assets/gold-bars-coins.jpg';
+
+const MISSION_TABS = [
+  {
+    label: 'Our Mission',
+    heading: 'Our Company Mission',
+    paragraphs: [
+      'Africa holds vast mineral wealth that, when responsibly developed, can drive transformative economic growth. Our mission is to be the trusted bridge between mineral resources and the capital, expertise, and governance needed to unlock that potential.',
+      'We operate with absolute transparency, rigorous technical standards, and a deep respect for the communities in which we work. Every project we take on is an opportunity to demonstrate that responsible mining and commercial success are complementary.',
+    ],
+  },
+  {
+    label: 'Our Vision',
+    heading: 'Our Company Vision',
+    paragraphs: [
+      "We envision an Africa where mineral wealth is developed transparently, safely, and to the lasting benefit of the communities and nations that hold it. Africa Gateway Consultancy aims to be the continent's most trusted technical and regulatory partner for that transformation.",
+      'By 2030, we aim to have supported over 200 mineral projects across Africa, setting the benchmark for how exploration, feasibility, and compliance work should be done on the continent.',
+    ],
+  },
+  {
+    label: 'Our Goal',
+    heading: 'Our Company Goal',
+    paragraphs: [
+      'Our goal is simple: to move every project we touch — safely, profitably, and responsibly — from raw resource to realised value, without cutting corners on technical rigour or regulatory compliance.',
+      'We measure our success not only in reports delivered, but in licences secured, financing unlocked, and communities that continue to benefit long after our engagement ends.',
+    ],
+  },
+];
 
 export default function Home() {
+  const [activeMissionTab, setActiveMissionTab] = useState(0);
+  const mission = MISSION_TABS[activeMissionTab];
+
   return (
     <main>
       {/* HERO */}
       <section
         className="relative min-h-screen flex items-center"
         style={{
-          backgroundImage: `linear-gradient(to right, rgba(26,18,5,0.88) 45%, rgba(26,18,5,0.4)), url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1400&q=80')`,
+          backgroundImage: `linear-gradient(to right, rgba(26,18,5,0.88) 45%, rgba(26,18,5,0.4)), url(${goldCoinStacks})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -52,10 +85,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-14 items-center">
             <div className="relative">
-              <div className="grid grid-cols-2 gap-4">
-                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500&q=80" alt="Mining operations" className="rounded-2xl w-full h-64 object-cover" />
-                <img src="https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?w=500&q=80" alt="Mineral samples" className="rounded-2xl w-full h-64 object-cover mt-8" />
-              </div>
+              <img src={goldBarsCoins} alt="Gold bars and coins" className="rounded-2xl w-full h-[28rem] object-cover shadow-lg" />
               <div className="absolute bottom-4 left-4 bg-[#8B6B0A] text-white rounded-xl p-5 shadow-lg">
                 <div className="text-3xl font-bold">15<span className="text-[#c9a84c]">+</span></div>
                 <div className="text-xs text-gray-200 uppercase tracking-wider mt-1">Years of<br />Experience</div>
@@ -64,7 +94,7 @@ export default function Home() {
             <div>
               <SectionHeader eyebrow="Company About" title={<>One of the fastest ways to unlock <em>mineral success</em></>} center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
-                Fongang Cyril Consultancy partners with mining companies, exploration firms, and investors across sub-Saharan Africa. We bring technical rigour, regulatory expertise, and decades of field experience to every engagement — from grassroots exploration through to project delivery.
+                Africa Gateway Consultancy partners with mining companies, exploration firms, and investors across sub-Saharan Africa. We bring technical rigour, regulatory expertise, and decades of field experience to every engagement — from grassroots exploration through to project delivery.
               </p>
               <div className="font-semibold text-[#1a1205] dm-heading text-sm mb-3">Our Core Specialisations:</div>
               <div className="grid grid-cols-2 gap-2 mb-8">
@@ -97,19 +127,23 @@ export default function Home() {
             <div>
               <SectionHeader eyebrow="About Mission" title={<>Our Main Goal: Serving <em>Local & Global Clients</em></>} center={false} />
               <div className="flex gap-2 mb-6 flex-wrap">
-                {['Our Mission', 'Our Vision', 'Our Goal'].map((tab, i) => (
-                  <span key={tab} className={`px-4 py-2 rounded-full text-sm font-semibold cursor-default ${i === 0 ? 'bg-[#8B6B0A] text-white' : 'bg-white dm-surface text-gray-500 border border-gray-200 dm-border'}`}>
-                    {tab}
-                  </span>
+                {MISSION_TABS.map((tab, i) => (
+                  <button
+                    key={tab.label}
+                    type="button"
+                    onClick={() => setActiveMissionTab(i)}
+                    className={`px-4 py-2 rounded-full text-sm font-semibold transition-colors ${i === activeMissionTab ? 'bg-[#8B6B0A] text-white' : 'bg-white dm-surface text-gray-500 border border-gray-200 dm-border hover:border-[#8B6B0A] hover:text-[#8B6B0A]'}`}
+                  >
+                    {tab.label}
+                  </button>
                 ))}
               </div>
-              <h4 className="font-bold text-[#1a1205] dm-heading mb-3">Our Company Mission</h4>
-              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Africa holds vast mineral wealth that, when responsibly developed, can drive transformative economic growth. Our mission is to be the trusted bridge between mineral resources and the capital, expertise, and governance needed to unlock that potential.
-              </p>
-              <p className="text-gray-500 dm-muted text-sm leading-relaxed">
-                We operate with absolute transparency, rigorous technical standards, and a deep respect for the communities in which we work. Every project we take on is an opportunity to demonstrate that responsible mining and commercial success are complementary.
-              </p>
+              <h4 className="font-bold text-[#1a1205] dm-heading mb-3">{mission.heading}</h4>
+              {mission.paragraphs.map((p, i) => (
+                <p key={i} className={`text-gray-500 dm-muted text-sm leading-relaxed ${i < mission.paragraphs.length - 1 ? 'mb-4' : ''}`}>
+                  {p}
+                </p>
+              ))}
             </div>
             <div>
               <img src="https://images.unsplash.com/photo-1529400971008-f566de0e6dfc?w=700&q=80" alt="Team collaborating" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
@@ -128,28 +162,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PROJECTS */}
-      <section className="py-24 bg-[#faf5ec] dm-bg-alt">
+      {/* PARTNER COMPANIES */}
+      <section className="py-24 bg-white dm-bg">
         <div className="max-w-7xl mx-auto px-6">
-          <SectionHeader eyebrow="Our Portfolio" title="Featured Projects" subtitle="A selection of landmark engagements across the continent." />
-          <div className="grid md:grid-cols-3 gap-6 mb-10">
-            {PROJECTS.map((p) => (
-              <div key={p.title} className="group rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow">
-                <div className="relative overflow-hidden h-56">
-                  <img src={p.image} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                  <div className="absolute top-4 left-4">
-                    <span className="bg-[#8B6B0A] text-white text-xs font-semibold px-3 py-1 rounded-full">{p.type}</span>
-                  </div>
-                </div>
-                <div className="bg-white dm-surface p-5">
-                  <h3 className="font-bold text-[#1a1205] dm-heading mb-1">{p.title}</h3>
-                  <p className="text-sm text-gray-400 dm-muted">{p.country}</p>
+          <SectionHeader eyebrow="Our Partners" title="Companies We Help to Obtain Permits and Offer Consultancy" subtitle="Mining companies we support with permitting, compliance, and technical consultancy across Africa." />
+          <div className="grid sm:grid-cols-2 gap-6">
+            {PARTNER_COMPANIES.map((c) => (
+              <div key={c.name} className="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow h-72">
+                <img src={c.image} alt={c.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+                <div className="absolute bottom-0 left-0 p-6">
+                  <span className="text-white text-xl font-bold">{c.name}</span>
                 </div>
               </div>
             ))}
-          </div>
-          <div className="text-center">
-            <Button to="/projects" variant="outline" showArrow>View All Projects</Button>
           </div>
         </div>
       </section>
@@ -157,7 +183,7 @@ export default function Home() {
       {/* TESTIMONIALS */}
       <section className="py-24 bg-white dm-bg">
         <div className="max-w-7xl mx-auto px-6">
-          <SectionHeader eyebrow="Our Experiences" title="Trusted By Global Clients" subtitle="What our clients say about working with Fongang Cyril Consultancy." />
+          <SectionHeader eyebrow="Our Experiences" title="Trusted By Global Clients" subtitle="What our clients say about working with Africa Gateway Consultancy." />
           <div className="grid md:grid-cols-3 gap-6">
             {TESTIMONIALS.map((t) => <TestimonialCard key={t.name} {...t} />)}
           </div>

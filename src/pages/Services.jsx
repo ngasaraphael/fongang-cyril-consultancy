@@ -42,7 +42,7 @@ export default function Services() {
       >
         <div className="max-w-3xl mx-auto px-6">
           <h1 className="text-4xl lg:text-5xl font-bold mb-4">Our Services</h1>
-          <p className="text-gray-300 text-base"><span className="text-[#c9a84c]">Fongang Cyril Consultancy</span> › Services</p>
+          <p className="text-gray-300 text-base"><span className="text-[#c9a84c]">Africa Gateway Consultancy</span> › Services</p>
         </div>
       </section>
 
@@ -80,7 +80,7 @@ export default function Services() {
             <div>
               <SectionHeader eyebrow="Service 01" title="Mineral Exploration" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Fongang Cyril Consultancy delivers comprehensive geological surveys and resource assessments across sub-Saharan Africa. From regional reconnaissance to drill-ready target definition, we apply modern remote sensing, geochemistry, and geophysical techniques to reduce exploration risk.
+                Africa Gateway Consultancy delivers comprehensive geological surveys and resource assessments across sub-Saharan Africa. From regional reconnaissance to drill-ready target definition, we apply modern remote sensing, geochemistry, and geophysical techniques to reduce exploration risk.
               </p>
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
                 Our exploration geologists have operated in over twelve countries, understanding the unique geological terranes and logistical environments that define African exploration. We produce all work to NI 43-101 and JORC Code standards.

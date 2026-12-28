@@ -1,3 +1,4 @@
+import partnerCoreMining from '../assets/partner-site-core-mining.jpg';
 import partnerXinyang from '../assets/partner-site-xinyang.jpg';
 import partnerCaminco from '../assets/partner-site-caminco.jpg';
 
@@ -91,11 +92,15 @@ export const TESTIMONIALS = [
 export const CONTACT = {
   address: 'Douala, Carrefour Lycée Makepe',
   phone: '+256 700 123 456',
-  email: 'gatewayafricangold@gmail.com',
+  email: 'africangatewaytradeinvestment@gmail.com',
   hours: 'Monday – Friday: 08:00 – 17:00 EAT',
 };
 
 export const PARTNER_COMPANIES = [
+  {
+    name: 'Core Mining Ltd',
+    image: partnerCoreMining,
+  },
   {
     name: 'Xin Yang',
     image: partnerXinyang,

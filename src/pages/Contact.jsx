@@ -29,10 +29,10 @@ export default function Contact() {
                 <div className="w-12 h-12 bg-[#8B6B0A] rounded-xl flex items-center justify-center shrink-0">
                   <Icon size={20} className="text-white" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <div className="text-xs font-bold text-[#8B6B0A] uppercase tracking-wider mb-1">{label}</div>
                   {href ? (
-                    <a href={href} className="text-sm text-gray-600 dm-body hover:text-[#8B6B0A] transition-colors">{value}</a>
+                    <a href={href} className="text-sm text-gray-600 dm-body [overflow-wrap:anywhere] hover:text-[#8B6B0A] transition-colors">{value.split('@')[0]}<wbr />@{value.split('@')[1]}</a>
                   ) : (
                     <p className="text-sm text-gray-600 dm-body">{value}</p>
                   )}

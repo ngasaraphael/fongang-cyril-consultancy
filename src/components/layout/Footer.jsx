@@ -69,7 +69,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
                 <Mail size={15} className="shrink-0 text-[#c9a84c]" />
-                <a href={`mailto:${CONTACT.email}`} className="hover:text-[#c9a84c] transition-colors">{CONTACT.email}</a>
+                <a href={`mailto:${CONTACT.email}`} className="min-w-0 [overflow-wrap:anywhere] hover:text-[#c9a84c] transition-colors">{CONTACT.email.split('@')[0]}<wbr />@{CONTACT.email.split('@')[1]}</a>
               </li>
             </ul>
           </div>

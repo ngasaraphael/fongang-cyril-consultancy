@@ -169,7 +169,7 @@ export default function Home() {
       <section className="py-24 bg-white dm-bg">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeader eyebrow="Our Partners" title="Companies We Help to Obtain Permits and Offer Consultancy" subtitle="Mining companies we support with permitting, compliance, and technical consultancy across Africa." />
-          <div className="grid sm:grid-cols-2 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {PARTNER_COMPANIES.map((c) => (
               <div key={c.name} className="group relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow h-72">
                 <img src={c.image} alt={c.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />

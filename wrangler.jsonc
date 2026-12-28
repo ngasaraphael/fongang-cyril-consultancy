@@ -1,0 +1,9 @@
+{
+  "name": "africa-gateway-consultancy",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Lets /about, /services and /contact open directly
+    "not_found_handling": "single-page-application"
+  }
+}

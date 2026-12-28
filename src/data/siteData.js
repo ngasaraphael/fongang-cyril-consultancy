@@ -8,26 +8,15 @@ export const NAV_LINKS = [
     href: '/about',
     children: [
       { label: 'Our Story', href: '/about#story' },
-      { label: 'Our Team', href: '/about#team' },
       { label: 'Our Values', href: '/about#values' },
     ],
   },
-  {
-    label: 'Services',
-    href: '/services',
-    children: [
-      { label: 'Mineral Exploration', href: '/services#exploration' },
-      { label: 'Feasibility Studies', href: '/services#feasibility' },
-      { label: 'Project Management', href: '/services#management' },
-      { label: 'Environmental Advisory', href: '/services#environmental' },
-      { label: 'Compliance & Licensing', href: '/services#compliance' },
-    ],
-  },
+  { label: 'Services', href: '/services' },
   { label: 'Contact Us', href: '/contact' },
 ];
 
 export const STATS = [
-  { value: 15, suffix: '+', label: 'Years of Experience' },
+  { value: 8, suffix: '', label: 'Years of Experience' },
   { value: 120, suffix: '+', label: 'Projects Completed' },
   { value: 48, suffix: '+', label: 'Expert Consultants' },
   { value: 99, suffix: '%', label: 'Client Satisfaction' },
@@ -39,7 +28,7 @@ export const SERVICES = [
     icon: 'Search',
     title: 'Mineral Exploration',
     description:
-      'Comprehensive geological surveys and resource assessment across sub-Saharan Africa using advanced remote sensing and field techniques.',
+      'Gold exploration and geological project coordination across Cameroon and the wider Central African region, from reconnaissance to drill-target development.',
   },
   {
     id: 'feasibility',
@@ -60,21 +49,21 @@ export const SERVICES = [
     icon: 'Leaf',
     title: 'Environmental Advisory',
     description:
-      'Environmental impact assessments and sustainability strategies that meet international standards and protect local ecosystems.',
+      'Coordination of environmental and social assessments for mineral projects across Cameroon, working with accredited environmental consultants.',
   },
   {
     id: 'compliance',
     icon: 'Shield',
     title: 'Compliance & Licensing',
     description:
-      'Expert navigation of regulatory frameworks, mining licences, and community engagement processes across African jurisdictions.',
+      'Support with licensing, permitting, regulatory documentation, and community relations for gold exploration, development, and trading in Cameroon.',
   },
   {
     id: 'trading',
     icon: 'BarChart2',
-    title: 'Commodity Trading Advisory',
+    title: 'Gold Trading Advisory',
     description:
-      'Market intelligence, pricing analysis, and offtake strategy for gold, copper, cobalt, and other critical minerals.',
+      'Trusted connections between legitimate gold producers, sellers, buyers, and investors across Cameroon and the Central African gold market.',
   },
 ];
 

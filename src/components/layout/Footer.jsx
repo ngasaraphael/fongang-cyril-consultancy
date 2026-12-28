@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Mail, Send, MessageCircle, AtSign, Share2 } from 'lucide-react';
-import { CONTACT, NAV_LINKS } from '../../data/siteData';
+import { MapPin, Mail } from 'lucide-react';
+import { CONTACT, NAV_LINKS, SERVICES } from '../../data/siteData';
 
 export default function Footer() {
   return (
@@ -18,20 +18,9 @@ export default function Footer() {
                 <div className="text-xs text-[#c9a84c] font-semibold tracking-widest uppercase">Consultancy</div>
               </div>
             </div>
-            <p className="text-sm leading-relaxed text-gray-400 mb-5">
+            <p className="text-sm leading-relaxed text-gray-400">
               Unlocking Africa's mineral wealth through expert guidance, ethical practice, and world-class technical knowledge.
             </p>
-            <div className="flex gap-3">
-              {[MessageCircle, AtSign, Share2, Send].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-9 h-9 bg-[#8B6B0A]/40 hover:bg-[#8B6B0A] rounded-lg flex items-center justify-center transition-colors"
-                >
-                  <Icon size={15} />
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Quick Links */}
@@ -56,14 +45,14 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-5 text-sm uppercase tracking-wider">Our Services</h4>
             <ul className="space-y-2.5">
-              {['Mineral Exploration', 'Feasibility Studies', 'Project Management', 'Environmental Advisory', 'Compliance & Licensing'].map((s) => (
-                <li key={s}>
+              {SERVICES.map((s) => (
+                <li key={s.id}>
                   <Link
-                    to="/services"
+                    to={`/services#${s.id}`}
                     className="text-sm text-gray-400 hover:text-[#c9a84c] transition-colors flex items-center gap-1.5"
                   >
                     <span className="w-1 h-1 bg-[#8B6B0A] rounded-full" />
-                    {s}
+                    {s.title}
                   </Link>
                 </li>
               ))}
@@ -80,7 +69,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-400">
                 <Mail size={15} className="shrink-0 text-[#c9a84c]" />
-                {CONTACT.email}
+                <a href={`mailto:${CONTACT.email}`} className="hover:text-[#c9a84c] transition-colors">{CONTACT.email}</a>
               </li>
             </ul>
           </div>
@@ -89,12 +78,8 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
-          <span>Â© {new Date().getFullYear()} Africa Gateway Consultancy. All rights reserved.</span>
-          <div className="flex gap-5">
-            <Link to="#" className="hover:text-[#c9a84c] transition-colors">Privacy Policy</Link>
-            <Link to="#" className="hover:text-[#c9a84c] transition-colors">Terms of Use</Link>
-          </div>
+        <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-center gap-3 text-xs text-gray-500">
+          <span>© {new Date().getFullYear()} Africa Gateway Consultancy. All rights reserved.</span>
         </div>
       </div>
     </footer>

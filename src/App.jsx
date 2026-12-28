@@ -12,7 +12,8 @@ import Contact from './pages/Contact';
 const NAVBAR_OFFSET = 110;
 
 function ScrollHandler() {
-  const { pathname, hash } = useLocation();
+  // key changes on every click, so re-clicking the current page's link scrolls back up
+  const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
     if (hash) {
@@ -31,7 +32,7 @@ function ScrollHandler() {
     } else {
       window.scrollTo({ top: 0, behavior: 'instant' });
     }
-  }, [pathname, hash]);
+  }, [pathname, hash, key]);
 
   return null;
 }

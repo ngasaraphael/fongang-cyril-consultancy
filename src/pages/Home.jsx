@@ -9,14 +9,14 @@ import { STATS, SERVICES, TESTIMONIALS, PARTNER_COMPANIES } from '../data/siteDa
 import { Link } from 'react-router-dom';
 import goldCoinStacks from '../assets/gold-coin-stacks.jpg';
 import goldBarsCoins from '../assets/gold-bars-coins.jpg';
+import communityHandshake from '../assets/community-handshake.jpg';
 
 const MISSION_TABS = [
   {
     label: 'Our Mission',
     heading: 'Our Company Mission',
     paragraphs: [
-      'Africa holds vast mineral wealth that, when responsibly developed, can drive transformative economic growth. Our mission is to be the trusted bridge between mineral resources and the capital, expertise, and governance needed to unlock that potential.',
-      'We operate with absolute transparency, rigorous technical standards, and a deep respect for the communities in which we work. Every project we take on is an opportunity to demonstrate that responsible mining and commercial success are complementary.',
+      "Our mission is to serve as a trusted gateway to Central Africa's gold market, combining local knowledge, regional networks, and responsible business practices to facilitate exploration, investment, and gold transactions.",
     ],
   },
   {
@@ -65,7 +65,7 @@ export default function Home() {
               From exploration to export, we provide end-to-end mineral consultancy services grounded in technical excellence, ethical practice, and deep African market knowledge.
             </p>
             <ul className="space-y-2.5 mb-10">
-              {['15+ years of on-the-ground expertise', 'Operations across 12 African countries', 'ISO-compliant processes and reporting'].map((item) => (
+              {['8 years of on-the-ground experience', 'Operations across Cameroon and Central Africa', 'ISO-compliant processes and reporting'].map((item) => (
                 <li key={item} className="flex items-center gap-2.5 text-sm text-gray-200">
                   <CheckCircle2 size={16} className="text-[#c9a84c] shrink-0" />
                   {item}
@@ -87,14 +87,17 @@ export default function Home() {
             <div className="relative">
               <img src={goldBarsCoins} alt="Gold bars and coins" className="rounded-2xl w-full h-[28rem] object-cover shadow-lg" />
               <div className="absolute bottom-4 left-4 bg-[#8B6B0A] text-white rounded-xl p-5 shadow-lg">
-                <div className="text-3xl font-bold">15<span className="text-[#c9a84c]">+</span></div>
+                <div className="text-3xl font-bold">08</div>
                 <div className="text-xs text-gray-200 uppercase tracking-wider mt-1">Years of<br />Experience</div>
               </div>
             </div>
             <div>
               <SectionHeader eyebrow="Company About" title={<>One of the fastest ways to unlock <em>mineral success</em></>} center={false} />
+              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
+                Founded in Douala, Cameroon, in 2018, Africa Gateway Consultancy connects investors and businesses with opportunities in Cameroon's growing gold sector.
+              </p>
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
-                Africa Gateway Consultancy partners with mining companies, exploration firms, and investors across sub-Saharan Africa. We bring technical rigour, regulatory expertise, and decades of field experience to every engagement — from grassroots exploration through to project delivery.
+                Since expanding operations to Bertoua in 2026, we have focused on gold exploration, mineral project facilitation, and connecting legitimate gold buyers and sellers within Cameroon and the wider Central African region.
               </p>
               <div className="font-semibold text-[#1a1205] dm-heading text-sm mb-3">Our Core Specialisations:</div>
               <div className="grid grid-cols-2 gap-2 mb-8">
@@ -146,7 +149,7 @@ export default function Home() {
               ))}
             </div>
             <div>
-              <img src="https://images.unsplash.com/photo-1529400971008-f566de0e6dfc?w=700&q=80" alt="Team collaborating" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
+              <img src={communityHandshake} alt="Handshake at a community gathering" className="rounded-2xl w-full h-96 object-cover shadow-lg object-[50%_28%]" />
             </div>
           </div>
         </div>

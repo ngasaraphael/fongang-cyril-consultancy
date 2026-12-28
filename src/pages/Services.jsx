@@ -2,6 +2,12 @@ import { Search, FileText, Settings, Leaf, Shield, BarChart2, CheckCircle2, Arro
 import SectionHeader from '../components/ui/SectionHeader';
 import Button from '../components/ui/Button';
 import { SERVICES } from '../data/siteData';
+import drillRigControls from '../assets/drill-rig-controls.jpg';
+import drillCoreSampling from '../assets/drill-core-sampling.jpg';
+import rockSamples from '../assets/rock-samples-drill-pipes.jpg';
+import drillingCrew from '../assets/drilling-crew.jpg';
+import communityGathering from '../assets/community-gathering.jpg';
+import goldBarsCoins from '../assets/gold-bars-coins.jpg';
 
 const PROCESS = [
   { step: '01', title: 'Initial Consultation', text: 'We listen to understand your project stage, goals, and challenges before proposing anything.' },
@@ -12,24 +18,21 @@ const PROCESS = [
 
 const ENV_DELIVERABLES = [
   'Environmental & Social Impact Assessment (ESIA)',
-  'Environmental Management Plan (EMP)',
-  'Biodiversity Offset & Mitigation Strategy',
-  'Baseline Environmental Surveys',
-  'Stakeholder Engagement Reports',
-  'ISO 14001 Gap Analysis & Implementation',
-  'Acid Rock Drainage & Tailings Assessment',
-  'Post-Closure Rehabilitation Planning',
+  'Environmental Management Plans',
+  'Baseline Surveys',
+  'Biodiversity Assessments',
+  'Stakeholder Engagement',
+  'Rehabilitation Planning',
 ];
 
 const COMPLIANCE_DELIVERABLES = [
-  'Mining Licence Applications & Renewals',
-  'Artisanal & Small-Scale Mining (ASM) Formalisation',
-  'Regulatory Due Diligence for Investors',
-  'Compliance Audit & Gap Reports',
-  'Export Permit & Documentation Assistance',
-  'Community Development Agreement (CDA) Drafting',
-  'Health, Safety & Environment (HSE) Policy Review',
-  'OECD / ICGLR Conflict-Free Mineral Certification',
+  'Mining & exploration licence support',
+  'Regulatory and compliance assistance',
+  'Gold trading and export documentation support',
+  'Community & stakeholder engagement',
+  'Regulatory due diligence',
+  'Artisanal & small-scale mining formalisation support',
+  'Local project representation and government liaison',
 ];
 
 export default function Services() {
@@ -38,7 +41,7 @@ export default function Services() {
       {/* Hero */}
       <section
         className="py-20 text-white text-center"
-        style={{ backgroundImage: `linear-gradient(rgba(26,18,5,0.82), rgba(26,18,5,0.82)), url('https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1400&q=80')`, backgroundSize: 'cover', backgroundPosition: 'center' }}
+        style={{ backgroundImage: `linear-gradient(rgba(26,18,5,0.7), rgba(26,18,5,0.7)), url(${drillRigControls})`, backgroundSize: 'cover', backgroundPosition: 'center 22%' }}
       >
         <div className="max-w-3xl mx-auto px-6">
           <h1 className="text-4xl lg:text-5xl font-bold mb-4">Our Services</h1>
@@ -80,13 +83,16 @@ export default function Services() {
             <div>
               <SectionHeader eyebrow="Service 01" title="Mineral Exploration" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Africa Gateway Consultancy delivers comprehensive geological surveys and resource assessments across sub-Saharan Africa. From regional reconnaissance to drill-ready target definition, we apply modern remote sensing, geochemistry, and geophysical techniques to reduce exploration risk.
+                Africa Gateway Consultancy provides gold exploration and geological project coordination across Cameroon and the wider Central African region. We lead local exploration activities from reconnaissance and target generation through sampling, geophysical surveys, and drill-target development.
+              </p>
+              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
+                Our responsibilities include field coordination, geological data collection, exploration programme management, stakeholder engagement, and project logistics. For advanced technical studies, resource estimation, laboratory analysis, and feasibility studies, we work with specialist partners including SGS and SRK Consulting.
               </p>
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
-                Our exploration geologists have operated in over twelve countries, understanding the unique geological terranes and logistical environments that define African exploration. We produce all work to NI 43-101 and JORC Code standards.
+                Our goal is to identify promising mineral opportunities and advance them toward technically credible, investment-ready projects.
               </p>
               <ul className="space-y-2 mb-8">
-                {['Regional geological mapping & remote sensing', 'Soil geochemistry & stream sediment surveys', 'Ground & airborne geophysics', 'Drill targeting & programme management', 'Resource estimation (NI 43-101 / JORC)'].map((item) => (
+                {['Reconnaissance & target generation', 'Sampling & geophysical surveys', 'Drill-target development', 'Field coordination & geological data collection', 'Exploration programme management & logistics'].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-gray-600 dm-body">
                     <CheckCircle2 size={15} className="text-[#8B6B0A] shrink-0" />{item}
                   </li>
@@ -94,7 +100,7 @@ export default function Services() {
               </ul>
               <Button to="/contact" showArrow>Discuss Your Project</Button>
             </div>
-            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=700&q=80" alt="Mineral exploration" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
+            <img src={drillCoreSampling} alt="Checking drill core samples beside a drill rig" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
           </div>
         </div>
       </section>
@@ -103,7 +109,7 @@ export default function Services() {
       <section id="feasibility" className="py-24 bg-white dm-bg">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-14 items-center">
-            <img src="https://images.unsplash.com/photo-1529400971008-f566de0e6dfc?w=700&q=80" alt="Feasibility studies" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
+            <img src={rockSamples} alt="Examining rock samples beside stacked drill pipes" className="rounded-2xl w-full h-96 object-cover shadow-lg object-[80%_50%]" />
             <div>
               <SectionHeader eyebrow="Service 02" title="Feasibility Studies" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
@@ -146,7 +152,7 @@ export default function Services() {
               </ul>
               <Button to="/contact" showArrow>Talk to Our Team</Button>
             </div>
-            <img src="https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?w=700&q=80" alt="Project management" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
+            <img src={drillingCrew} alt="Drilling crew working at a rig" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
           </div>
         </div>
       </section>
@@ -159,10 +165,13 @@ export default function Services() {
             <div>
               <SectionHeader eyebrow="Service 04" title="Environmental Advisory" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Responsible mining demands rigorous environmental management. Our environmental scientists and social specialists deliver assessments and management plans that meet international standards — IFC Performance Standards, Equator Principles, and national regulatory requirements — while protecting the ecosystems and communities that host your project.
+                Africa Gateway Consultancy coordinates environmental and social assessments for mineral projects across Cameroon, helping clients integrate responsible environmental management into project development.
+              </p>
+              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
+                Our services include ESIA, environmental management plans, baseline surveys, biodiversity assessments, stakeholder engagement, and rehabilitation planning.
               </p>
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
-                We work proactively with operators to embed environmental stewardship into project design, not just compliance documentation. The result is a stronger social licence, lower risk of regulatory delays, and a project that investors and lenders can back with confidence.
+                For specialized environmental studies and regulatory compliance, we work with accredited environmental consultants in Cameroon, including Bioconcept International, while Africa Gateway manages local coordination and project integration.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-8">
                 {ENV_DELIVERABLES.map((item) => (
@@ -184,10 +193,13 @@ export default function Services() {
             <div>
               <SectionHeader eyebrow="Service 05" title="Compliance & Licensing" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Navigating the regulatory landscape of African mining jurisdictions requires deep local knowledge and strong government relationships. Our compliance and licensing specialists have worked inside and alongside regulatory authorities in Cameroon, Uganda, DRC, Zambia, Ghana, and beyond — giving our clients a genuine procedural advantage.
+                Navigating Cameroon's gold sector requires more than technical expertise—it requires a deep understanding of regulations, local communities, government procedures, and the realities of the gold business.
+              </p>
+              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
+                Africa Gateway Consultancy helps clients navigate the regulatory and operational requirements of gold exploration, development, and trading in Cameroon. We coordinate licensing and permitting, regulatory documentation, local stakeholder engagement, community relations, and compliance requirements, helping projects operate responsibly and within the applicable legal framework.
               </p>
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
-                We guide clients through the full licence lifecycle: from initial application and community engagement through to renewal, transfer, and conversion. We also support investors conducting regulatory due diligence on acquisition targets and help operators achieve conflict-mineral free certification under OECD and ICGLR frameworks.
+                Our local knowledge allows us to bridge the gap between investors, government authorities, local communities, project owners, and gold-market participants—reducing regulatory risk and creating a smoother path from opportunity to execution.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-8">
                 {COMPLIANCE_DELIVERABLES.map((item) => (
@@ -198,23 +210,29 @@ export default function Services() {
               </div>
               <Button to="/contact" showArrow>Speak to a Specialist</Button>
             </div>
-            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=700&q=80" alt="Compliance and licensing" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
+            <img src={communityGathering} alt="People meeting at a community gathering" className="rounded-2xl w-full h-96 object-cover shadow-lg object-[50%_25%]" />
           </div>
         </div>
       </section>
 
-      {/* ── COMMODITY TRADING ADVISORY ── */}
+      {/* ── GOLD TRADING ADVISORY ── */}
       <section id="trading" className="py-24 bg-white dm-bg">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-14 items-center">
-            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700&q=80" alt="Commodity trading advisory" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
+            <img src={goldBarsCoins} alt="Gold bars and coins" className="rounded-2xl w-full h-96 object-cover shadow-lg" />
             <div>
-              <SectionHeader eyebrow="Service 06" title="Commodity Trading Advisory" center={false} />
+              <SectionHeader eyebrow="Service 06" title="Gold Trading Advisory" center={false} />
               <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
-                Understanding market dynamics is as important as understanding geology. Our commodity advisors provide real-time intelligence on pricing, offtake structures, and buyer networks for gold, copper, cobalt, tantalum, and other critical minerals produced across Africa.
+                Understanding the gold market requires strong knowledge of local supply, pricing, regulations, buyers, logistics, and the realities of doing business in Cameroon.
+              </p>
+              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-4">
+                Africa Gateway Consultancy facilitates connections between legitimate gold producers, sellers, buyers, investors, and international trading partners, helping clients navigate the commercial and regulatory aspects of gold transactions.
+              </p>
+              <p className="text-gray-500 dm-muted text-sm leading-relaxed mb-6">
+                Our focus is to create trusted, compliant, and commercially viable connections across Cameroon and the Central African gold market.
               </p>
               <ul className="space-y-2 mb-8">
-                {['Commodity price forecasting & market analysis', 'Offtake agreement structuring & negotiation', 'Buyer identification & introduction', 'Revenue optimisation strategies', 'Export logistics & chain-of-custody advisory'].map((item) => (
+                {['Gold market intelligence & pricing guidance', 'Buyer and seller identification', 'Transaction facilitation & commercial negotiations', 'Export documentation & logistics coordination', 'Supply-chain and transaction due diligence', 'Gold project and offtake opportunities'].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-gray-600 dm-body">
                     <CheckCircle2 size={15} className="text-[#8B6B0A] shrink-0" />{item}
                   </li>

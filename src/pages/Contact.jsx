@@ -22,7 +22,7 @@ export default function Contact() {
           <div className="grid sm:grid-cols-2 gap-5">
             {[
               { icon: MapPin, label: 'Head Office', value: CONTACT.address },
-              { icon: Mail, label: 'Contact Email', value: CONTACT.email },
+              { icon: Mail, label: 'Contact Email', value: CONTACT.email, href: `mailto:${CONTACT.email}` },
               { icon: Clock, label: 'Office Hours', value: CONTACT.hours },
             ].map(({ icon: Icon, label, value, href }) => (
               <div key={label} className="flex gap-4 p-5 bg-[#faf5ec] dm-bg-alt rounded-2xl">

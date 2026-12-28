@@ -29,7 +29,7 @@ export default function StatCounter({ value, suffix, label }) {
   return (
     <div ref={ref} className="text-center">
       <div className="text-4xl lg:text-5xl font-bold text-white mb-1">
-        {displayed}
+        {String(displayed).padStart(2, '0')}
         <span className="text-[#c9a84c]">{suffix}</span>
       </div>
       <div className="text-sm text-gray-300 font-medium">{label}</div>

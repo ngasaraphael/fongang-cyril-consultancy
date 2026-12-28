@@ -10,6 +10,7 @@ import { Link } from 'react-router-dom';
 import goldCoinStacks from '../assets/gold-coin-stacks.jpg';
 import goldBarsCoins from '../assets/gold-bars-coins.jpg';
 import communityHandshake from '../assets/community-handshake.jpg';
+import drillingCrew from '../assets/drilling-crew.jpg';
 
 const MISSION_TABS = [
   {
@@ -148,8 +149,9 @@ export default function Home() {
                 </p>
               ))}
             </div>
-            <div>
-              <img src={communityHandshake} alt="Handshake at a community gathering" className="rounded-2xl w-full h-96 object-cover shadow-lg object-[50%_28%]" />
+            <div className="space-y-6">
+              <img src={communityHandshake} alt="Handshake at a community gathering" className="rounded-2xl w-full h-72 object-cover shadow-lg object-[50%_23%]" />
+              <img src={drillingCrew} alt="Drilling crew working at a rig" className="rounded-2xl w-full h-72 object-cover object-[50%_40%] shadow-lg" />
             </div>
           </div>
         </div>

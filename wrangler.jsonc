@@ -1,6 +1,12 @@
 {
   "name": "africa-gateway-consultancy",
   "compatibility_date": "2026-12-01",
+  // Keeps the free workers.dev address working alongside the real domain
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "africanmineralgateway.com", "custom_domain": true },
+    { "pattern": "www.africanmineralgateway.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     // Lets /about, /services and /contact open directly
